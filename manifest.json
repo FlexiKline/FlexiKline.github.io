@@ -1,11 +1,11 @@
 {
-    "name": "example",
-    "short_name": "example",
+    "name": "FlexiKline",
+    "short_name": "FlexiKline",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Example App for a flexible Kline package project.",
+    "description": "FlexiKline - A flexible Kline package example app.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
