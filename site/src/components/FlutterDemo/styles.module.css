@@ -1,0 +1,13 @@
+.frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border: 1px solid var(--fk-border);
+  border-radius: 12px;
+  background: var(--fk-surface);
+}
+
+.label {
+  color: var(--fk-text-muted);
+}

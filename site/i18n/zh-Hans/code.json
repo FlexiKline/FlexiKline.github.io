@@ -360,5 +360,71 @@
   "theme.tags.tagsPageTitle": {
     "message": "标签",
     "description": "The title of the tag list page"
+  },
+  "home.meta.title": {
+    "message": "Flutter K 线图表框架"
+  },
+  "home.meta.description": {
+    "message": "FlexiKline 是面向股票、数字货币行情的 Flutter K 线图表框架。指标、绘制工具、样式和手势都是可替换的扩展点。"
+  },
+  "home.hero.tagline": {
+    "message": "面向股票、数字货币行情的 Flutter K 线图表框架。指标、绘制工具、样式和手势都是可替换的扩展点，业务侧按需组合。"
+  },
+  "home.hero.getStarted": {
+    "message": "快速开始"
+  },
+  "home.demo.title": {
+    "message": "FlexiKline 演示"
+  },
+  "demo.placeholder": {
+    "message": "交互演示"
+  },
+  "home.feature.indicators.title": {
+    "message": "指标框架"
+  },
+  "home.feature.indicators.desc": {
+    "message": "直绘、预计算、外部数据三类指标。计算与绘制解耦，可单独测试，指标支持动画。"
+  },
+  "home.feature.drawTools.title": {
+    "message": "绘制工具框架"
+  },
+  "home.feature.drawTools.desc": {
+    "message": "实现 DrawObject 定义图形与命中判定，绘图工具包内置 19 种工具。"
+  },
+  "home.feature.config.title": {
+    "message": "一切可配置"
+  },
+  "home.feature.config.desc": {
+    "message": "样式、参数、指标、绘制整体序列化，写入时机由业务侧决定。"
+  },
+  "home.feature.gestures.title": {
+    "message": "手势与多平台"
+  },
+  "home.feature.gestures.desc": {
+    "message": "支持触摸、鼠标、触控板与键盘；惯性平移、双指或滚轮缩放、十字线。可运行于 Android、iOS、Web、macOS、Windows、Linux。"
+  },
+  "home.copy.aria": {
+    "message": "复制命令"
+  },
+  "home.copy.done": {
+    "message": "已复制"
+  },
+  "home.copy.label": {
+    "message": "复制"
+  },
+  "home.package.core": {
+    "message": "核心框架：图表 Widget 与 Controller、指标框架、十字线与 tooltip、手势、主题与配置。"
+  },
+  "home.package.painting": {
+    "message": "自绘组件的绘制原语：带缓存的标签、异形边框、代码绘制的图标。"
+  },
+  "home.package.indicators": {
+    "message": "常用技术指标，支持增量计算。"
+  },
+  "home.package.drawTools": {
+    "message": "19 种绘图工具：线、矩形与通道、斐波那契、艾略特波浪。"
+  },
+  "home.packages.title": {
+    "message": "包"
   }
 }
