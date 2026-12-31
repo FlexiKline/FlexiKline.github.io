@@ -46,5 +46,9 @@
   "item.label.Sponsor": {
     "message": "赞助",
     "description": "Navbar item with label Sponsor"
+  },
+  "item.label.Examples": {
+    "message": "示例",
+    "description": "Navbar item with label Examples"
   }
 }

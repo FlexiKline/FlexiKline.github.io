@@ -91,6 +91,7 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
+        {to: '/examples', label: 'Examples', position: 'left'},
         {
           type: 'dropdown',
           label: 'API',
@@ -126,6 +127,7 @@ const config: Config = {
           title: 'Docs',
           items: [
             {label: 'Getting Started', to: '/docs/getting-started'},
+            {label: 'Examples', to: '/examples'},
             {label: 'FAQ', to: '/docs/faq'},
           ],
         },

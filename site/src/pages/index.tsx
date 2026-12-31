@@ -48,7 +48,6 @@ export default function Home(): ReactNode {
           </div>
           <FlutterDemo
             route="/kline"
-            poster="/img/examples/kline"
             title={translate({id: 'home.demo.title', message: 'FlexiKline demo'})}
           />
         </div>

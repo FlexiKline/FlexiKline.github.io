@@ -426,5 +426,50 @@
   },
   "home.packages.title": {
     "message": "包"
+  },
+  "demo.title": {
+    "message": "FlexiKline 演示"
+  },
+  "demo.run": {
+    "message": "运行"
+  },
+  "demo.hint": {
+    "message": "拖动平移，滚轮或双指缩放。"
+  },
+  "demo.openFull": {
+    "message": "在新页面打开"
+  },
+  "examples.kline.title": {
+    "message": "K 线"
+  },
+  "examples.kline.desc": {
+    "message": "主副图指标、绘图工具、十字线和模拟实时更新。"
+  },
+  "examples.linked.title": {
+    "message": "多图联动"
+  },
+  "examples.linked.desc": {
+    "message": "三张图共用周期与指标，平移、缩放和十字线同步。"
+  },
+  "examples.mini.title": {
+    "message": "小 K 线"
+  },
+  "examples.mini.desc": {
+    "message": "固定高度、只保留左右平移的蜡烛图。"
+  },
+  "examples.painting.title": {
+    "message": "Painting"
+  },
+  "examples.painting.desc": {
+    "message": "flexi_painting 的绘制原语及其在图表绘制中的用法。"
+  },
+  "examples.meta.title": {
+    "message": "示例"
+  },
+  "examples.meta.description": {
+    "message": "可运行的 FlexiKline 示例。"
+  },
+  "examples.heading": {
+    "message": "示例"
   }
 }
