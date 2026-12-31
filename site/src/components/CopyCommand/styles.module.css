@@ -1,0 +1,27 @@
+.box {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  border: 1px solid var(--fk-border);
+  border-radius: 8px;
+  background: var(--fk-surface);
+}
+
+.command {
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  background: transparent;
+  color: var(--fk-text);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.copy {
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-left: 1px solid var(--fk-border);
+  background: transparent;
+  color: var(--fk-primary);
+  font-weight: 600;
+  cursor: pointer;
+}

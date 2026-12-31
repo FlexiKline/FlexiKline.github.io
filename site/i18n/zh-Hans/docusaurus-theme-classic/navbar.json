@@ -1,0 +1,54 @@
+{
+  "title": {
+    "message": "FlexiKline",
+    "description": "The title in the navbar"
+  },
+  "item.label.Docs": {
+    "message": "文档",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.API": {
+    "message": "API",
+    "description": "Navbar item with label API"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.flexi_kline": {
+    "message": "flexi_kline",
+    "description": "Navbar item with label flexi_kline"
+  },
+  "item.label.flexi_painting": {
+    "message": "flexi_painting",
+    "description": "Navbar item with label flexi_painting"
+  },
+  "item.label.flexi_kline_indicators": {
+    "message": "flexi_kline_indicators",
+    "description": "Navbar item with label flexi_kline_indicators"
+  },
+  "item.label.flexi_kline_draw_tools": {
+    "message": "flexi_kline_draw_tools",
+    "description": "Navbar item with label flexi_kline_draw_tools"
+  },
+  "logo.alt": {
+    "message": "FlexiKline 标志",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Pro": {
+    "message": "Pro",
+    "description": "Navbar item with label Pro"
+  },
+  "item.label.Changelog": {
+    "message": "更新日志",
+    "description": "Navbar item with label Changelog"
+  },
+  "item.label.Sponsor": {
+    "message": "赞助",
+    "description": "Navbar item with label Sponsor"
+  },
+  "item.label.Examples": {
+    "message": "示例",
+    "description": "Navbar item with label Examples"
+  }
+}

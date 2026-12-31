@@ -19,3 +19,9 @@ migrate_working_dir/
 .history/
 .codemap/
 .vscode/
+
+# Site
+site/node_modules/
+site/build/
+site/.docusaurus/
+site/.cache-loader/
