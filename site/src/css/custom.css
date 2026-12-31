@@ -1,22 +1,22 @@
 /* Brand colors: edit the --fk-* values, then run `node scripts/check-contrast.mjs`. */
 :root {
-  --fk-primary: #0f3a4a;
+  --fk-primary: #2b3138;
   --fk-on-primary: #ffffff;
-  --fk-accent: #187e69;
+  --fk-accent: #0e6f8c;
   --fk-on-accent: #ffffff;
   --fk-bg: #ffffff;
-  --fk-surface: #f3f7f8;
-  --fk-text: #1b2b33;
-  --fk-text-muted: #52646c;
-  --fk-border: #dce5e8;
+  --fk-surface: #f5f5f6;
+  --fk-text: #1c1f23;
+  --fk-text-muted: #565c64;
+  --fk-border: #e0e2e5;
 
   --ifm-color-primary: var(--fk-primary);
-  --ifm-color-primary-dark: #0e3443;
-  --ifm-color-primary-darker: #0d313f;
-  --ifm-color-primary-darkest: #0b2934;
-  --ifm-color-primary-light: #274e5c;
-  --ifm-color-primary-lighter: #335865;
-  --ifm-color-primary-lightest: #577580;
+  --ifm-color-primary-dark: #272c32;
+  --ifm-color-primary-darker: #252a30;
+  --ifm-color-primary-darkest: #1e2227;
+  --ifm-color-primary-light: #40464c;
+  --ifm-color-primary-lighter: #4b5056;
+  --ifm-color-primary-lightest: #6b6f74;
   --ifm-font-color-base: var(--fk-text);
   --ifm-font-color-base-inverse: var(--fk-on-primary);
   --ifm-font-color-secondary: var(--fk-text-muted);
@@ -27,26 +27,26 @@
   --ifm-toc-border-color: var(--fk-border);
   --ifm-hr-border-color: var(--fk-border);
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(15, 58, 74, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(43, 49, 56, 0.1);
 }
 
 [data-theme='dark'] {
-  --fk-primary: #3cc9a8;
-  --fk-on-primary: #0b1a21;
-  --fk-accent: #22c3a0;
-  --fk-on-accent: #0b1a21;
-  --fk-bg: #0b1a21;
-  --fk-surface: #11252e;
-  --fk-text: #e2ebee;
-  --fk-text-muted: #9ab0b8;
-  --fk-border: #1e3540;
+  --fk-primary: #5bb8d4;
+  --fk-on-primary: #121416;
+  --fk-accent: #4aa8c8;
+  --fk-on-accent: #121416;
+  --fk-bg: #121416;
+  --fk-surface: #1a1d20;
+  --fk-text: #e6e8ea;
+  --fk-text-muted: #a0a6ad;
+  --fk-border: #2a2e33;
 
-  --ifm-color-primary-dark: #36b597;
-  --ifm-color-primary-darker: #33ab8f;
-  --ifm-color-primary-darkest: #2a8d76;
-  --ifm-color-primary-light: #50ceb1;
-  --ifm-color-primary-lighter: #59d1b5;
-  --ifm-color-primary-lightest: #77d9c2;
+  --ifm-color-primary-dark: #52a6bf;
+  --ifm-color-primary-darker: #4d9cb4;
+  --ifm-color-primary-darkest: #408194;
+  --ifm-color-primary-light: #6bbfd8;
+  --ifm-color-primary-lighter: #74c3da;
+  --ifm-color-primary-lightest: #8ccde1;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
@@ -58,7 +58,7 @@ button:focus-visible,
 }
 
 .footer--dark {
-  --ifm-footer-background-color: #0b1a21;
+  --ifm-footer-background-color: #121416;
 }
 
 [data-theme='dark'] .footer--dark {

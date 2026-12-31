@@ -78,8 +78,8 @@ const config: Config = {
   themeConfig: {
     image: 'img/og-cover.png',
     colorMode: {
-      defaultMode: 'light',
-      respectPrefersColorScheme: true,
+      defaultMode: 'dark',
+      respectPrefersColorScheme: false,
     },
     navbar: {
       title: 'FlexiKline',
