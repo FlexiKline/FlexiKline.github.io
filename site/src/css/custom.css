@@ -9,6 +9,7 @@
   --fk-text: #1c1f23;
   --fk-text-muted: #565c64;
   --fk-border: #e0e2e5;
+  --fk-device: #2b3138;
 
   --ifm-color-primary: var(--fk-primary);
   --ifm-color-primary-dark: #272c32;
@@ -40,6 +41,7 @@
   --fk-text: #e6e8ea;
   --fk-text-muted: #a0a6ad;
   --fk-border: #2a2e33;
+  --fk-device: #2a2e33;
 
   --ifm-color-primary-dark: #52a6bf;
   --ifm-color-primary-darker: #4d9cb4;
