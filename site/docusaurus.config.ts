@@ -108,6 +108,9 @@ const config: Config = {
             },
           ],
         },
+        {to: '/pro', label: 'Pro', position: 'left'},
+        {to: '/changelog', label: 'Changelog', position: 'left'},
+        {to: '/sponsor', label: 'Sponsor', position: 'left'},
         {type: 'localeDropdown', position: 'right'},
         {
           href: 'https://github.com/FlexiKline/FlexiKline',
@@ -135,6 +138,8 @@ const config: Config = {
         {
           title: 'More',
           items: [
+            {label: 'Changelog', to: '/changelog'},
+            {label: 'Sponsor', to: '/sponsor'},
             {label: 'GitHub', href: 'https://github.com/FlexiKline/FlexiKline'},
             {label: 'pub.dev', href: 'https://pub.dev/packages/flexi_kline'},
           ],

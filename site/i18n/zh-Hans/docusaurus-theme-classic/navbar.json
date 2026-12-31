@@ -34,5 +34,17 @@
   "logo.alt": {
     "message": "FlexiKline 标志",
     "description": "The alt text of navbar logo"
+  },
+  "item.label.Pro": {
+    "message": "Pro",
+    "description": "Navbar item with label Pro"
+  },
+  "item.label.Changelog": {
+    "message": "更新日志",
+    "description": "Navbar item with label Changelog"
+  },
+  "item.label.Sponsor": {
+    "message": "赞助",
+    "description": "Navbar item with label Sponsor"
   }
 }

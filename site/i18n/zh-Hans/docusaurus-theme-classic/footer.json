@@ -34,5 +34,13 @@
   "copyright": {
     "message": "© 2026 FlexiKline. 使用 Docusaurus 构建。",
     "description": "The footer copyright"
+  },
+  "link.item.label.Changelog": {
+    "message": "更新日志",
+    "description": "The label of footer link with label=Changelog linking to /changelog"
+  },
+  "link.item.label.Sponsor": {
+    "message": "赞助",
+    "description": "The label of footer link with label=Sponsor linking to /sponsor"
   }
 }
