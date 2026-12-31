@@ -10,6 +10,7 @@ const tagline =
 const config: Config = {
   title: 'FlexiKline',
   tagline,
+  favicon: 'img/favicon.png',
   future: {
     v4: true,
   },
@@ -38,6 +39,10 @@ const config: Config = {
   },
 
   headTags: [
+    {
+      tagName: 'link',
+      attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'},
+    },
     {tagName: 'meta', attributes: {property: 'og:type', content: 'website'}},
     {tagName: 'meta', attributes: {property: 'og:site_name', content: 'FlexiKline'}},
     {tagName: 'meta', attributes: {name: 'twitter:card', content: 'summary_large_image'}},
@@ -71,12 +76,14 @@ const config: Config = {
   ],
 
   themeConfig: {
+    image: 'img/og-cover.png',
     colorMode: {
       defaultMode: 'light',
       respectPrefersColorScheme: true,
     },
     navbar: {
       title: 'FlexiKline',
+      logo: {alt: 'FlexiKline logo', src: 'img/logo.png'},
       items: [
         {
           type: 'docSidebar',
