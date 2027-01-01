@@ -1,4 +1,4 @@
-import type {CSSProperties, ReactNode} from 'react';
+import type {CSSProperties, ReactNode, SyntheticEvent} from 'react';
 import {useEffect, useId, useState} from 'react';
 import {useColorMode} from '@docusaurus/theme-common';
 import Translate, {translate} from '@docusaurus/Translate';
@@ -16,6 +16,16 @@ type Props = {
 };
 
 const RUN_EVENT = 'flexikline-demo-run';
+
+// Flutter writes the cursor as an inline style on `<flutter-view>`, so the injected rule needs `!important`.
+// Resize cursors are kept so the draggable dividers stay discoverable.
+function dotCursorCss(colorMode: string): string {
+  const [fill, stroke] = colorMode === 'dark' ? ['%23a0a6ad', '%23121416'] : ['%23565c64', '%23ffffff'];
+  const svg =
+    `<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'>` +
+    `<circle cx='12' cy='12' r='7' fill='${fill}' fill-opacity='0.7' stroke='${stroke}' stroke-opacity='0.8'/></svg>`;
+  return `flutter-view:not([style*="resize"]){cursor:url("data:image/svg+xml,${svg}") 12 12,auto !important}`;
+}
 
 export default function FlutterDemo({route, height, poster, title}: Props): ReactNode {
   const id = useId();
@@ -41,6 +51,16 @@ export default function FlutterDemo({route, height, poster, title}: Props): Reac
   // The query goes before the hash: the demo reads `Uri.base.queryParameters` and matches routes by the hash.
   const src = `/playground/?embed=1&theme=${colorMode}#${route}`;
 
+  // The demo is served from the same origin, so its document can be styled from here. The iframe is rebuilt
+  // on every theme change, so the rule is added on every load.
+  const injectCursor = (event: SyntheticEvent<HTMLIFrameElement>) => {
+    const doc = event.currentTarget.contentDocument;
+    if (!doc) return;
+    const style = doc.createElement('style');
+    style.textContent = dotCursorCss(colorMode);
+    doc.head.appendChild(style);
+  };
+
   const screenStyle = height ? ({'--fk-demo-h': `${height}px`} as CSSProperties) : undefined;
 
   return (
@@ -54,6 +74,7 @@ export default function FlutterDemo({route, height, poster, title}: Props): Reac
               src={src}
               title={label}
               loading="lazy"
+              onLoad={injectCursor}
             />
           ) : (
             <>
