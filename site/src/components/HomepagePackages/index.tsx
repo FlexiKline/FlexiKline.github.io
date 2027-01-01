@@ -38,7 +38,7 @@ const packages: Pkg[] = [
     name: 'flexi_kline_draw_tools',
     description: (
       <Translate id="home.package.drawTools">
-        19 drawing tools: lines, rectangle and channels, Fibonacci, Elliott waves.
+        A range of drawing tools: lines, rectangle and channels, Fibonacci, Elliott waves.
       </Translate>
     ),
   },

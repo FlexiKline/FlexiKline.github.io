@@ -389,7 +389,7 @@
     "message": "绘制工具框架"
   },
   "home.feature.drawTools.desc": {
-    "message": "实现 DrawObject 定义图形与命中判定，绘图工具包内置 19 种工具。"
+    "message": "实现 DrawObject 定义图形与命中判定，绘图工具包内置多种工具。"
   },
   "home.feature.config.title": {
     "message": "一切可配置"
@@ -422,7 +422,7 @@
     "message": "常用技术指标，支持增量计算。"
   },
   "home.package.drawTools": {
-    "message": "19 种绘图工具：线、矩形与通道、斐波那契、艾略特波浪。"
+    "message": "多种绘图工具：线、矩形与通道、斐波那契、艾略特波浪。"
   },
   "home.packages.title": {
     "message": "包"
