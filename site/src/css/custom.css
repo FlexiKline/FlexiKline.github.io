@@ -23,7 +23,8 @@
   --ifm-font-color-secondary: var(--fk-text-muted);
   --ifm-background-color: var(--fk-bg);
   --ifm-background-surface-color: var(--fk-surface);
-  --ifm-navbar-background-color: var(--fk-bg);
+  --ifm-navbar-background-color: var(--fk-surface);
+  --ifm-navbar-shadow: none;
   --ifm-color-emphasis-300: var(--fk-border);
   --ifm-navbar-search-input-background-color: var(--fk-border);
   --ifm-navbar-search-input-color: var(--fk-text);
@@ -53,6 +54,10 @@
   --ifm-color-primary-lighter: #74c3da;
   --ifm-color-primary-lightest: #8ccde1;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.navbar {
+  border-bottom: 1px solid var(--fk-border);
 }
 
 a:focus-visible,
