@@ -25,6 +25,9 @@
   --ifm-background-surface-color: var(--fk-surface);
   --ifm-navbar-background-color: var(--fk-bg);
   --ifm-color-emphasis-300: var(--fk-border);
+  --ifm-navbar-search-input-background-color: var(--fk-border);
+  --ifm-navbar-search-input-color: var(--fk-text);
+  --ifm-navbar-search-input-placeholder-color: var(--fk-text-muted);
   --ifm-toc-border-color: var(--fk-border);
   --ifm-hr-border-color: var(--fk-border);
   --ifm-code-font-size: 95%;
