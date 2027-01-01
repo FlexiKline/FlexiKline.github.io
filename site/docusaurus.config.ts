@@ -15,6 +15,10 @@ const config: Config = {
     v4: true,
   },
 
+  // Locales have different baseUrls; a fixed namespace gives them one localStorage key, so the
+  // color mode is shared when switching language.
+  storage: {namespace: 'flexikline'},
+
   url: 'https://flexikline.github.io',
   baseUrl: '/',
   trailingSlash: false,
