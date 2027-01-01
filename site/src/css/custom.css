@@ -74,3 +74,11 @@ button:focus-visible,
 [data-theme='dark'] .footer--dark {
   --ifm-footer-background-color: var(--fk-surface);
 }
+
+/* The architecture diagram has a white background; in dark mode, frame it as a card. */
+[data-theme='dark'] .markdown img[src*='architecture'] {
+  padding: 16px;
+  border: 1px solid var(--fk-border);
+  border-radius: 12px;
+  background-color: #fff;
+}
