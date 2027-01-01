@@ -46,7 +46,7 @@ const features: Feature[] = [
     title: <Translate id="home.feature.drawTools.title">Drawing tool framework</Translate>,
     description: (
       <Translate id="home.feature.drawTools.desc">
-        Implement DrawObject for your own shape and hit test. The draw tools package ships 19 tools.
+        Implement DrawObject for your own shape and hit test. The draw tools package ships a range of tools.
       </Translate>
     ),
     icon: (

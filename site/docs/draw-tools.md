@@ -5,7 +5,7 @@ title: Drawing tools
 
 # Drawing tools
 
-Drawings are shapes the user places on the chart, such as trend lines and Fibonacci retracements. `flexi_kline` provides the drawing framework; [flexi_kline_draw_tools](https://pub.dev/packages/flexi_kline_draw_tools) provides 19 ready-made tools.
+Drawings are shapes the user places on the chart, such as trend lines and Fibonacci retracements. `flexi_kline` provides the drawing framework; [flexi_kline_draw_tools](https://pub.dev/packages/flexi_kline_draw_tools) provides a range of ready-made tools.
 
 ## Set up
 
