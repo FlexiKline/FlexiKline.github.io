@@ -57,7 +57,7 @@
 
   .screen {
     width: 100%;
-    height: min(var(--fk-demo-h, 852px), calc(100svh - var(--ifm-navbar-height) - 6rem));
+    height: var(--fk-demo-h, min(852px, calc(100svh - var(--ifm-navbar-height) - 6rem)));
     border-radius: 11px;
   }
 }
