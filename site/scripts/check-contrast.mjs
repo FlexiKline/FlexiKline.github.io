@@ -50,6 +50,7 @@ const pairs = [
   ['text', 'surface', 4.5],
   ['text-muted', 'bg', 4.5],
   ['text-muted', 'surface', 4.5],
+  ['text-muted', 'border', 4.5], // search box placeholder
   ['primary', 'bg', 4.5],
   ['primary', 'surface', 4.5],
   ['on-primary', 'primary', 4.5],

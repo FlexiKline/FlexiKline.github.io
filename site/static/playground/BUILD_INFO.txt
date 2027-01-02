@@ -1,7 +1,8 @@
-ref: df1941a5
-commit: df1941a547e7129ab0eda47933351c36fd9b3c20
-tree: ecf61bcad4845f996c186dda3435049533e4a96b
-built_at: 2026-12-31 17:53:31 +0800
+ref: worktree
+commit: 3c38b0dbe29fd7c2a3c2303b9effec6b05d47b76
+tree: a255b339c2d7a4d62f850fed8acb20f4efe7d4a6
+dirty: true
+built_at: 2027-01-02 06:24:42 +0800
 base_href: /playground/
 routes:
   /kline
@@ -9,3 +10,17 @@ routes:
   /linked-kline
   /mini-kline
   /painting
+dirty_files:
+   M apps/demo/lib/main.dart
+   M apps/demo/lib/src/app.dart
+   M apps/demo/lib/src/config/app_kline_theme.dart
+   M apps/demo/lib/src/presentation/shared/widgets/title_with_tag.dart
+   M apps/demo/lib/src/theme/app_theme.dart
+   M apps/demo/lib/src/widgets/circle_icon_button.dart
+   M apps/demo/lib/src/widgets/theme_toggle_button.dart
+   M apps/demo/test/src/presentation/shared/widgets/title_with_tag_test.dart
+   M apps/demo/test/src/widgets/circle_icon_button_test.dart
+  ?? apps/demo/lib/src/launch_params.dart
+  ?? apps/demo/lib/src/theme/app_colors.dart
+  ?? apps/demo/test/src/app_test.dart
+  ?? apps/demo/test/src/launch_params_test.dart

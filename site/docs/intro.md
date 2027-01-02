@@ -10,7 +10,7 @@ FlexiKline is a Flutter candlestick (K-line) chart framework for stock and crypt
 ## Features
 
 - **Indicator framework**: three kinds of indicators (direct, computed, external). Calculation is separate from painting, so a calculator can be tested on its own.
-- **Drawing tool framework**: implement a `DrawObject` for your own shape and hit test, or use the 19 tools in `flexi_kline_draw_tools`.
+- **Drawing tool framework**: implement a `DrawObject` for your own shape and hit test, or use the ready-made tools in `flexi_kline_draw_tools`.
 - **Configurable**: styles, parameters, indicators and drawings serialize to JSON. Your app decides when to persist them.
 - **Main and sub panes**: one main pane with sub panes stacked below it, resizable at runtime, with fullscreen and landscape layouts.
 - **Gestures**: touch, mouse, trackpad and keyboard. Pan with inertia, pinch or wheel zoom, crosshair, price-axis scaling and pane resizing. The chart also works inside scrollable containers.
@@ -26,6 +26,10 @@ FlexiKline is a Flutter candlestick (K-line) chart framework for stock and crypt
 | [flexi_painting](https://pub.dev/packages/flexi_painting) | Painting primitives (cached labels, shapes, batched drawing). `flexi_kline` re-exports it |
 
 Most apps depend on `flexi_kline` and add the indicator and drawing packages they need. `flexi_painting` is useful on its own for other custom-drawn widgets.
+
+## Architecture
+
+![FlexiKline architecture](/img/architecture.png)
 
 ## Requirements
 

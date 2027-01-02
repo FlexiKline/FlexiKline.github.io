@@ -5,7 +5,7 @@ title: 绘图工具
 
 # 绘图工具
 
-绘图是用户放在图上的图形，例如趋势线和斐波那契回调。`flexi_kline` 提供绘图框架，[flexi_kline_draw_tools](https://pub.dev/packages/flexi_kline_draw_tools) 提供 19 个现成工具。
+绘图是用户放在图上的图形，例如趋势线和斐波那契回调。`flexi_kline` 提供绘图框架，[flexi_kline_draw_tools](https://pub.dev/packages/flexi_kline_draw_tools) 提供多种现成工具。
 
 ## 接入
 

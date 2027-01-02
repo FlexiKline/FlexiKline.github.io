@@ -355,7 +355,7 @@ class CompiledApp {
       SD: x0 => x0.classList,
       SE: x0 => x0.x,
       SF: (x0,x1) => x0.prepend(x1),
-      SG: (x0,x1,x2,x3) => x0.pushState(x1,x2,x3),
+      SG: (d, digits) => d.toFixed(digits),
       SH: (x0,x1) => x0.getElementsByClassName(x1),
       SI: x0 => x0.naturalHeight,
       SJ: x0 => x0.send(),
@@ -365,7 +365,7 @@ class CompiledApp {
       TD: x0 => x0.relatedTarget,
       TE: x0 => x0.top,
       TF: x0 => x0.parentElement,
-      TG: x0 => x0.history,
+      TG: x0 => x0.maxHeight,
       TH: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const setValue = dartInstance.exports.$wasmF32ArraySet;
         for (let i = 0; i < length; i++) {
@@ -380,7 +380,7 @@ class CompiledApp {
       UD: x0 => x0.hasFocus(),
       UE: x0 => x0.left,
       UF: x0 => x0.innerHeight,
-      UG: x0 => x0.search,
+      UG: x0 => x0.maxWidth,
       UH: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const setValue = dartInstance.exports.$wasmF64ArraySet;
         for (let i = 0; i < length; i++) {
@@ -403,7 +403,7 @@ class CompiledApp {
       VD: x0 => x0.shiftKey,
       VE: x0 => x0.scrollTop,
       VF: x0 => x0.innerWidth,
-      VG: x0 => x0.location,
+      VG: x0 => x0.minHeight,
       VH: (x0,x1) => x0.dispatchEvent(x1),
       VI: x0 => x0.displayHeight,
       VJ: (x0,x1,x2) => x0.setRequestHeader(x1,x2),
@@ -413,7 +413,7 @@ class CompiledApp {
       WD: x0 => x0.body,
       WE: x0 => x0.offsetTop,
       WF: x0 => x0.height,
-      WG: x0 => x0.pathname,
+      WG: x0 => x0.minWidth,
       WH: (x0,x1) => x0.createEvent(x1),
       WI: x0 => x0.displayWidth,
       WJ: (x0,x1) => { x0.responseType = x1 },
@@ -423,7 +423,7 @@ class CompiledApp {
       XD: x0 => x0.visibilityState,
       XE: x0 => x0.scrollLeft,
       XF: x0 => x0.width,
-      XG: (x0,x1,x2,x3) => x0.replaceState(x1,x2,x3),
+      XG: (x0,x1,x2,x3) => x0.pushState(x1,x2,x3),
       XH: (x0,x1,x2,x3) => x0.initEvent(x1,x2,x3),
       XI: x0 => x0.duration,
       XJ: () => new XMLHttpRequest(),
@@ -433,10 +433,7 @@ class CompiledApp {
       YD: (x0,x1,x2) => x0.removeEventListener(x1,x2),
       YE: x0 => x0.offsetLeft,
       YF: x0 => x0.clientHeight,
-      YG: o => {
-        const proto = Object.getPrototypeOf(o);
-        return proto === Object.prototype || proto === null;
-      },
+      YG: x0 => x0.history,
       YH: x0 => x0.readText(),
       YI: (x0,x1) => ({frameIndex: x0,completeFramesOnly: x1}),
       YJ: () => {
@@ -452,7 +449,7 @@ class CompiledApp {
       ZD: x0 => x0.disconnect(),
       ZE: x0 => x0.offsetParent,
       ZF: x0 => x0.clientWidth,
-      ZG: o => Object.keys(o),
+      ZG: x0 => x0.search,
       ZH: x0 => x0.clipboard,
       ZI: (x0,x1) => x0.decode(x1),
       ZJ: x0 => x0.hostElement,
@@ -466,7 +463,7 @@ class CompiledApp {
       aD: x0 => new Intl.Locale(x0),
       aE: x0 => x0.offsetY,
       aF: x0 => x0.isConnected,
-      aG: x0 => x0.state,
+      aG: x0 => x0.location,
       aH: (x0,x1) => x0.writeText(x1),
       aI: x0 => x0.image,
       aJ: x0 => x0.location,
@@ -476,7 +473,7 @@ class CompiledApp {
       bD: x0 => x0.region,
       bE: x0 => x0.offsetX,
       bF: x0 => x0.head,
-      bG: x0 => x0.hash,
+      bG: x0 => x0.pathname,
       bH: x0 => x0.unlock(),
       bI: x0 => x0.close(),
       bJ: (x0,x1) => x0.getModifierState(x1),
@@ -490,7 +487,7 @@ class CompiledApp {
       cD: x0 => x0.script,
       cE: (o, p, r) => o.replace(p, () => r),
       cF: (x0,x1) => { x0.content = x1 },
-      cG: x0 => x0.state,
+      cG: (x0,x1,x2,x3) => x0.replaceState(x1,x2,x3),
       cH: (x0,x1) => x0.lock(x1),
       cI: (x0,x1,x2,x3,x4) => ({type: x0,data: x1,premultiplyAlpha: x2,colorSpaceConversion: x3,preferAnimation: x4}),
       cJ: x0 => x0.metaKey,
@@ -500,7 +497,10 @@ class CompiledApp {
       dD: x0 => x0.language,
       dE: (x0,x1) => { x0.lastIndex = x1 },
       dF: (x0,x1) => { x0.name = x1 },
-      dG: (x0,x1) => x0.go(x1),
+      dG: o => {
+        const proto = Object.getPrototypeOf(o);
+        return proto === Object.prototype || proto === null;
+      },
       dH: x0 => x0.orientation,
       dI: x0 => new window.ImageDecoder(x0),
       dJ: x0 => x0.altKey,
@@ -520,7 +520,7 @@ class CompiledApp {
         }
       },
       eF: (x0,x1) => x0.removeChild(x1),
-      eG: (x0,x1) => x0.querySelectorAll(x1),
+      eG: o => Object.keys(o),
       eH: (x0,x1) => x0.querySelector(x1),
       eI: x0 => x0.name,
       eJ: x0 => x0.ctrlKey,
@@ -530,7 +530,7 @@ class CompiledApp {
       fD: (x0,x1) => x0.observe(x1),
       fE: o => o instanceof RegExp,
       fF: x0 => x0.firstChild,
-      fG: (d, digits) => d.toFixed(digits),
+      fG: x0 => x0.state,
       fH: (x0,x1) => { x0.title = x1 },
       fI: x0 => x0.repetitionCount,
       fJ: x0 => x0.isComposing,
@@ -540,7 +540,7 @@ class CompiledApp {
       gD: (wasmFunction,f) => finalizeWrapper(f, function(x0,x1) { return wasmFunction(f,arguments.length,x0,x1) }),
       gE: x0 => x0.dotAll,
       gF: x0 => x0.viewConstraints,
-      gG: x0 => x0.maxHeight,
+      gG: x0 => x0.hash,
       gH: (x0,x1) => x0.vibrate(x1),
       gI: x0 => x0.frameCount,
       gJ: x0 => x0.code,
@@ -550,7 +550,7 @@ class CompiledApp {
       hD: x0 => new ResizeObserver(x0),
       hE: x0 => x0.unicode,
       hF: x0 => x0.hostElement,
-      hG: x0 => x0.maxWidth,
+      hG: x0 => x0.state,
       hH: x0 => x0.arrayBuffer(),
       hI: x0 => x0.selectedTrack,
       hJ: x0 => x0.repeat,
@@ -560,7 +560,7 @@ class CompiledApp {
       iD: (x0,x1) => x0.getPropertyValue(x1),
       iE: x0 => x0.ignoreCase,
       iF: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
-      iG: x0 => x0.minHeight,
+      iG: (x0,x1) => x0.go(x1),
       iH: o => {
         if (o === null || o === undefined) return 0;
         if (o instanceof ArrayBuffer) return 1;
@@ -578,7 +578,7 @@ class CompiledApp {
       jD: x0 => globalThis.parseFloat(x0),
       jE: x0 => x0.multiline,
       jF: x0 => ({runApp: x0}),
-      jG: x0 => x0.minWidth,
+      jG: (x0,x1) => x0.querySelectorAll(x1),
       jH: x0 => x0.status,
       jI: x0 => x0.ready,
       jJ: x0 => x0.extraAssets,

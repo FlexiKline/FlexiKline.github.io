@@ -24,4 +24,5 @@ migrate_working_dir/
 site/node_modules/
 site/build/
 site/.docusaurus/
+site/.docusaurus-dev/
 site/.cache-loader/
